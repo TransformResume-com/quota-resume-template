@@ -10,6 +10,14 @@
 
 A one-page A4 CV for enterprise and B2B sales executives, account executives and sales managers in the United States and Canada. A quota attainment table (fiscal year, quota, closed, attainment) comes first, then experience with a deals-won line for each role. Bold deep jade headings, one column, no photo, and it stays clear in black and white and easy for applicant tracking systems.
 
+## Who this is for
+
+A one-page A4 CV for enterprise and B2B sales executives, account executives and sales managers in the United States and Canada.
+
+## Keywords
+
+Quota resume template, Quota resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
